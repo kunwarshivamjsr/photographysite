@@ -1,50 +1,43 @@
-📸 Photography Portfolio Website
+# 📸 Photography Portfolio Website
 
 A modern, responsive photography portfolio website designed to showcase stunning visuals, highlight creative work, and attract potential clients.
 
-🌟 Features
+---
 
-Fully responsive design (mobile, tablet, desktop)
+## 🌟 Features
 
-Clean and minimal layout
+- Fully responsive design (mobile, tablet, desktop)
+- Clean and minimal layout
+- Gallery with high-quality image display
+- Smooth scrolling navigation
+- About section with photographer bio
+- Contact form for inquiries
+- Social media integration
+- Fast loading and optimized performance
 
-Gallery with high-quality image display
+---
 
-Smooth scrolling navigation
+## 🖼️ Sections Included
 
-About section with photographer bio
+- **Home** – Hero section with featured image  
+- **Gallery / Portfolio** – Image showcase  
+- **About** – Photographer introduction  
+- **Services** – Photography packages or specialties  
+- **Contact** – Contact form and social links  
 
-Contact form for inquiries
+---
 
-Social media integration
+## 🛠️ Built With
 
-Fast loading and optimized performance
+- HTML5  
+- CSS3  
+- JavaScript  
+- (Optional) Bootstrap / Tailwind CSS  
+- (Optional) Lightbox Gallery Plugin  
 
-🖼️ Sections Included
+---
 
-Home – Hero section with featured image
-
-Gallery / Portfolio – Image showcase
-
-About – Photographer introduction
-
-Services – Photography packages or specialties
-
-Contact – Contact form and social links
-
-🛠️ Built With
-
-HTML5
-
-CSS3
-
-JavaScript
-
-(Optional) Bootstrap / Tailwind CSS
-
-(Optional) Lightbox Gallery Plugin
-
-📂 Folder Structure
+## 📂 Folder Structure
 photography-site/
 │
 ├── index.html
@@ -53,45 +46,55 @@ photography-site/
 ├── contact.html
 │
 ├── css/
-│   └── style.css
+│ └── style.css
 │
 ├── js/
-│   └── script.js
+│ └── script.js
 │
 └── images/
-    └── (all photography images)
-🚀 Getting Started
+└── (all photography images)
 
-Clone the repository:
 
-git clone https://github.com/yourusername/photography-site.git
+---
 
-Open the project folder:
+## 🚀 Getting Started
 
+### 1️⃣ Clone the repository
+git clone https://github.com/kunwarshivamjsr/photographysite
+
+### 2️⃣ Open the project folder
 cd photography-site
 
-Open index.html in your browser.
 
-🎨 Customization
+### 3️⃣ Open in browser
 
-Replace images inside the /images folder.
+Open `index.html` in your browser.
 
-Update text content in HTML files.
+---
 
-Modify colors and fonts in style.css.
+## 🎨 Customization
 
-Add additional gallery categories if needed.
+- Replace images inside the `/images` folder.
+- Update text content in HTML files.
+- Modify colors and fonts in `style.css`.
+- Add additional gallery categories if needed.
 
-📱 Responsive Design
+---
+
+## 📱 Responsive Design
 
 The layout automatically adapts to different screen sizes to ensure a seamless experience across devices.
 
-📬 Contact
+---
+
+## 📬 Contact
 
 For collaborations or inquiries:
 
-Email: shivamjsrcg@gmail.com
+- **Email:** shivamjsrcg@gmail.com  
 
-📄 License
+---
 
-This project is open source.
+## 📄 License
+
+This project is open source and free to use.
